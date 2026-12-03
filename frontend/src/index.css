@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-canvas: 248 250 252;
+    --color-sidebar: 255 255 255;
+    --color-surface: 255 255 255;
+    --color-surface-hover: 241 245 249;
+    --color-border-subtle: 226 232 240;
+    --color-code-surface: 248 250 252;
+    --color-ink: 15 23 42;
+    --color-ink-secondary: 71 85 105;
+    --color-ink-muted: 100 116 139;
+  }
+
+  .dark {
+    --color-canvas: 11 13 17;
+    --color-sidebar: 17 20 27;
+    --color-surface: 21 25 34;
+    --color-surface-hover: 26 31 43;
+    --color-border-subtle: 35 40 54;
+    --color-code-surface: 9 11 15;
+    --color-ink: 244 244 245;
+    --color-ink-secondary: 161 161 170;
+    --color-ink-muted: 113 113 122;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    background-color: rgb(var(--color-canvas));
+    color: rgb(var(--color-ink));
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
